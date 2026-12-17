@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "B1001",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 660,
+  "status": "paid"
+ },
+ {
+  "id": "B1002",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 350,
+  "status": "paid"
+ },
+ {
+  "id": "B1003",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 390,
+  "status": "paid"
+ },
+ {
+  "id": "B1004",
+  "month": "2026-06",
+  "city": "杭州",
+  "amount": 70,
+  "status": "paid"
+ },
+ {
+  "id": "B1005",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 240,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1006",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 80,
+  "status": "paid"
+ },
+ {
+  "id": "B1007",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 80,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1008",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 650,
+  "status": "paid"
+ },
+ {
+  "id": "B1009",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 340,
+  "status": "paid"
+ },
+ {
+  "id": "B1010",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 390,
+  "status": "paid"
+ },
+ {
+  "id": "B1011",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 500,
+  "status": "paid"
+ },
+ {
+  "id": "B1012",
+  "month": "2026-06",
+  "city": "杭州",
+  "amount": 780,
+  "status": "paid"
+ },
+ {
+  "id": "B1013",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 420,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1014",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 720,
+  "status": "paid"
+ },
+ {
+  "id": "B1015",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 250,
+  "status": "paid"
+ },
+ {
+  "id": "B1016",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 640,
+  "status": "paid"
+ },
+ {
+  "id": "B1017",
+  "month": "2026-06",
+  "city": "杭州",
+  "amount": 670,
+  "status": "paid"
+ },
+ {
+  "id": "B1018",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 620,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1019",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 70,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1020",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 210,
+  "status": "paid"
+ },
+ {
+  "id": "B1021",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 690,
+  "status": "paid"
+ },
+ {
+  "id": "B1022",
+  "month": "2026-06",
+  "city": "杭州",
+  "amount": 350,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1023",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 100,
+  "status": "paid"
+ },
+ {
+  "id": "B1024",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 830,
+  "status": "paid"
+ },
+ {
+  "id": "B1025",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 350,
+  "status": "paid"
+ },
+ {
+  "id": "B1026",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 750,
+  "status": "paid"
+ },
+ {
+  "id": "B1027",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 560,
+  "status": "paid"
+ },
+ {
+  "id": "B1028",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 120,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1029",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 250,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1030",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 360,
+  "status": "paid"
+ },
+ {
+  "id": "B1031",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 360,
+  "status": "paid"
+ },
+ {
+  "id": "B1032",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 190,
+  "status": "paid"
+ },
+ {
+  "id": "B1033",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 550,
+  "status": "paid"
+ },
+ {
+  "id": "B1034",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 650,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1035",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 640,
+  "status": "paid"
+ },
+ {
+  "id": "B1036",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 90,
+  "status": "paid"
+ },
+ {
+  "id": "B1037",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 380,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1038",
+  "month": "2026-06",
+  "city": "北京",
+  "amount": 190,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1039",
+  "month": "2026-06",
+  "city": "上海",
+  "amount": 590,
+  "status": "paid"
+ },
+ {
+  "id": "B1040",
+  "month": "2026-06",
+  "city": "成都",
+  "amount": 200,
+  "status": "paid"
+ },
+ {
+  "id": "B1041",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 570,
+  "status": "paid"
+ },
+ {
+  "id": "B1042",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 570,
+  "status": "paid"
+ },
+ {
+  "id": "B1043",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 560,
+  "status": "paid"
+ },
+ {
+  "id": "B1044",
+  "month": "2026-07",
+  "city": "北京",
+  "amount": 280,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1045",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 600,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1046",
+  "month": "2026-07",
+  "city": "北京",
+  "amount": 440,
+  "status": "paid"
+ },
+ {
+  "id": "B1047",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 150,
+  "status": "paid"
+ },
+ {
+  "id": "B1048",
+  "month": "2026-07",
+  "city": "成都",
+  "amount": 690,
+  "status": "paid"
+ },
+ {
+  "id": "B1049",
+  "month": "2026-07",
+  "city": "北京",
+  "amount": 320,
+  "status": "paid"
+ },
+ {
+  "id": "B1050",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 680,
+  "status": "paid"
+ },
+ {
+  "id": "B1051",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 460,
+  "status": "paid"
+ },
+ {
+  "id": "B1052",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 690,
+  "status": "paid"
+ },
+ {
+  "id": "B1053",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 710,
+  "status": "paid"
+ },
+ {
+  "id": "B1054",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 180,
+  "status": "paid"
+ },
+ {
+  "id": "B1055",
+  "month": "2026-07",
+  "city": "北京",
+  "amount": 420,
+  "status": "paid"
+ },
+ {
+  "id": "B1056",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 300,
+  "status": "paid"
+ },
+ {
+  "id": "B1057",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 860,
+  "status": "paid"
+ },
+ {
+  "id": "B1058",
+  "month": "2026-07",
+  "city": "成都",
+  "amount": 560,
+  "status": "paid"
+ },
+ {
+  "id": "B1059",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 130,
+  "status": "paid"
+ },
+ {
+  "id": "B1060",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 550,
+  "status": "paid"
+ },
+ {
+  "id": "B1061",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 740,
+  "status": "paid"
+ },
+ {
+  "id": "B1062",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 320,
+  "status": "paid"
+ },
+ {
+  "id": "B1063",
+  "month": "2026-07",
+  "city": "成都",
+  "amount": 710,
+  "status": "paid"
+ },
+ {
+  "id": "B1064",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 660,
+  "status": "paid"
+ },
+ {
+  "id": "B1065",
+  "month": "2026-07",
+  "city": "成都",
+  "amount": 230,
+  "status": "paid"
+ },
+ {
+  "id": "B1066",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 190,
+  "status": "paid"
+ },
+ {
+  "id": "B1067",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 530,
+  "status": "paid"
+ },
+ {
+  "id": "B1068",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 250,
+  "status": "paid"
+ },
+ {
+  "id": "B1069",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 350,
+  "status": "paid"
+ },
+ {
+  "id": "B1070",
+  "month": "2026-07",
+  "city": "北京",
+  "amount": 170,
+  "status": "paid"
+ },
+ {
+  "id": "B1071",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 650,
+  "status": "paid"
+ },
+ {
+  "id": "B1072",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 790,
+  "status": "paid"
+ },
+ {
+  "id": "B1073",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 320,
+  "status": "paid"
+ },
+ {
+  "id": "B1074",
+  "month": "2026-07",
+  "city": "成都",
+  "amount": 200,
+  "status": "paid"
+ },
+ {
+  "id": "B1075",
+  "month": "2026-07",
+  "city": "北京",
+  "amount": 580,
+  "status": "paid"
+ },
+ {
+  "id": "B1076",
+  "month": "2026-07",
+  "city": "北京",
+  "amount": 820,
+  "status": "paid"
+ },
+ {
+  "id": "B1077",
+  "month": "2026-07",
+  "city": "北京",
+  "amount": 530,
+  "status": "paid"
+ },
+ {
+  "id": "B1078",
+  "month": "2026-07",
+  "city": "成都",
+  "amount": 300,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1079",
+  "month": "2026-07",
+  "city": "杭州",
+  "amount": 550,
+  "status": "paid"
+ },
+ {
+  "id": "B1080",
+  "month": "2026-07",
+  "city": "上海",
+  "amount": 810,
+  "status": "paid"
+ },
+ {
+  "id": "B1081",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 110,
+  "status": "paid"
+ },
+ {
+  "id": "B1082",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 500,
+  "status": "paid"
+ },
+ {
+  "id": "B1083",
+  "month": "2026-08",
+  "city": "杭州",
+  "amount": 590,
+  "status": "paid"
+ },
+ {
+  "id": "B1084",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 270,
+  "status": "paid"
+ },
+ {
+  "id": "B1085",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 110,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1086",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 890,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1087",
+  "month": "2026-08",
+  "city": "杭州",
+  "amount": 60,
+  "status": "paid"
+ },
+ {
+  "id": "B1088",
+  "month": "2026-08",
+  "city": "杭州",
+  "amount": 800,
+  "status": "paid"
+ },
+ {
+  "id": "B1089",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 90,
+  "status": "paid"
+ },
+ {
+  "id": "B1090",
+  "month": "2026-08",
+  "city": "上海",
+  "amount": 220,
+  "status": "paid"
+ },
+ {
+  "id": "B1091",
+  "month": "2026-08",
+  "city": "上海",
+  "amount": 810,
+  "status": "paid"
+ },
+ {
+  "id": "B1092",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 240,
+  "status": "paid"
+ },
+ {
+  "id": "B1093",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 780,
+  "status": "paid"
+ },
+ {
+  "id": "B1094",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 740,
+  "status": "paid"
+ },
+ {
+  "id": "B1095",
+  "month": "2026-08",
+  "city": "杭州",
+  "amount": 840,
+  "status": "paid"
+ },
+ {
+  "id": "B1096",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 440,
+  "status": "paid"
+ },
+ {
+  "id": "B1097",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 460,
+  "status": "paid"
+ },
+ {
+  "id": "B1098",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 540,
+  "status": "paid"
+ },
+ {
+  "id": "B1099",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 80,
+  "status": "paid"
+ },
+ {
+  "id": "B1100",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 570,
+  "status": "paid"
+ },
+ {
+  "id": "B1101",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 430,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1102",
+  "month": "2026-08",
+  "city": "杭州",
+  "amount": 400,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1103",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 60,
+  "status": "paid"
+ },
+ {
+  "id": "B1104",
+  "month": "2026-08",
+  "city": "上海",
+  "amount": 590,
+  "status": "paid"
+ },
+ {
+  "id": "B1105",
+  "month": "2026-08",
+  "city": "杭州",
+  "amount": 490,
+  "status": "paid"
+ },
+ {
+  "id": "B1106",
+  "month": "2026-08",
+  "city": "上海",
+  "amount": 400,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1107",
+  "month": "2026-08",
+  "city": "上海",
+  "amount": 460,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1108",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 590,
+  "status": "paid"
+ },
+ {
+  "id": "B1109",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 330,
+  "status": "paid"
+ },
+ {
+  "id": "B1110",
+  "month": "2026-08",
+  "city": "杭州",
+  "amount": 730,
+  "status": "paid"
+ },
+ {
+  "id": "B1111",
+  "month": "2026-08",
+  "city": "上海",
+  "amount": 410,
+  "status": "paid"
+ },
+ {
+  "id": "B1112",
+  "month": "2026-08",
+  "city": "上海",
+  "amount": 760,
+  "status": "paid"
+ },
+ {
+  "id": "B1113",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 300,
+  "status": "paid"
+ },
+ {
+  "id": "B1114",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 690,
+  "status": "paid"
+ },
+ {
+  "id": "B1115",
+  "month": "2026-08",
+  "city": "上海",
+  "amount": 140,
+  "status": "paid"
+ },
+ {
+  "id": "B1116",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 210,
+  "status": "paid"
+ },
+ {
+  "id": "B1117",
+  "month": "2026-08",
+  "city": "北京",
+  "amount": 540,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1118",
+  "month": "2026-08",
+  "city": "杭州",
+  "amount": 450,
+  "status": "paid"
+ },
+ {
+  "id": "B1119",
+  "month": "2026-08",
+  "city": "杭州",
+  "amount": 280,
+  "status": "paid"
+ },
+ {
+  "id": "B1120",
+  "month": "2026-08",
+  "city": "成都",
+  "amount": 150,
+  "status": "paid"
+ },
+ {
+  "id": "B1121",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 240,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1122",
+  "month": "2026-09",
+  "city": "北京",
+  "amount": 170,
+  "status": "paid"
+ },
+ {
+  "id": "B1123",
+  "month": "2026-09",
+  "city": "成都",
+  "amount": 600,
+  "status": "paid"
+ },
+ {
+  "id": "B1124",
+  "month": "2026-09",
+  "city": "成都",
+  "amount": 560,
+  "status": "paid"
+ },
+ {
+  "id": "B1125",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 640,
+  "status": "paid"
+ },
+ {
+  "id": "B1126",
+  "month": "2026-09",
+  "city": "上海",
+  "amount": 500,
+  "status": "paid"
+ },
+ {
+  "id": "B1127",
+  "month": "2026-09",
+  "city": "北京",
+  "amount": 710,
+  "status": "paid"
+ },
+ {
+  "id": "B1128",
+  "month": "2026-09",
+  "city": "上海",
+  "amount": 730,
+  "status": "paid"
+ },
+ {
+  "id": "B1129",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 740,
+  "status": "paid"
+ },
+ {
+  "id": "B1130",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 110,
+  "status": "paid"
+ },
+ {
+  "id": "B1131",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 520,
+  "status": "paid"
+ },
+ {
+  "id": "B1132",
+  "month": "2026-09",
+  "city": "上海",
+  "amount": 690,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1133",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 460,
+  "status": "paid"
+ },
+ {
+  "id": "B1134",
+  "month": "2026-09",
+  "city": "成都",
+  "amount": 480,
+  "status": "paid"
+ },
+ {
+  "id": "B1135",
+  "month": "2026-09",
+  "city": "北京",
+  "amount": 880,
+  "status": "paid"
+ },
+ {
+  "id": "B1136",
+  "month": "2026-09",
+  "city": "北京",
+  "amount": 60,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1137",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 860,
+  "status": "paid"
+ },
+ {
+  "id": "B1138",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 60,
+  "status": "paid"
+ },
+ {
+  "id": "B1139",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 90,
+  "status": "paid"
+ },
+ {
+  "id": "B1140",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 840,
+  "status": "paid"
+ },
+ {
+  "id": "B1141",
+  "month": "2026-09",
+  "city": "北京",
+  "amount": 410,
+  "status": "paid"
+ },
+ {
+  "id": "B1142",
+  "month": "2026-09",
+  "city": "上海",
+  "amount": 470,
+  "status": "paid"
+ },
+ {
+  "id": "B1143",
+  "month": "2026-09",
+  "city": "成都",
+  "amount": 480,
+  "status": "paid"
+ },
+ {
+  "id": "B1144",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 110,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1145",
+  "month": "2026-09",
+  "city": "成都",
+  "amount": 240,
+  "status": "paid"
+ },
+ {
+  "id": "B1146",
+  "month": "2026-09",
+  "city": "成都",
+  "amount": 500,
+  "status": "paid"
+ },
+ {
+  "id": "B1147",
+  "month": "2026-09",
+  "city": "上海",
+  "amount": 690,
+  "status": "paid"
+ },
+ {
+  "id": "B1148",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 400,
+  "status": "paid"
+ },
+ {
+  "id": "B1149",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 420,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1150",
+  "month": "2026-09",
+  "city": "上海",
+  "amount": 500,
+  "status": "paid"
+ },
+ {
+  "id": "B1151",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 510,
+  "status": "paid"
+ },
+ {
+  "id": "B1152",
+  "month": "2026-09",
+  "city": "成都",
+  "amount": 490,
+  "status": "paid"
+ },
+ {
+  "id": "B1153",
+  "month": "2026-09",
+  "city": "成都",
+  "amount": 370,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1154",
+  "month": "2026-09",
+  "city": "上海",
+  "amount": 300,
+  "status": "paid"
+ },
+ {
+  "id": "B1155",
+  "month": "2026-09",
+  "city": "上海",
+  "amount": 810,
+  "status": "paid"
+ },
+ {
+  "id": "B1156",
+  "month": "2026-09",
+  "city": "北京",
+  "amount": 760,
+  "status": "paid"
+ },
+ {
+  "id": "B1157",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 310,
+  "status": "paid"
+ },
+ {
+  "id": "B1158",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 820,
+  "status": "paid"
+ },
+ {
+  "id": "B1159",
+  "month": "2026-09",
+  "city": "杭州",
+  "amount": 320,
+  "status": "paid"
+ },
+ {
+  "id": "B1160",
+  "month": "2026-09",
+  "city": "成都",
+  "amount": 100,
+  "status": "paid"
+ },
+ {
+  "id": "B1161",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 770,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1162",
+  "month": "2026-10",
+  "city": "杭州",
+  "amount": 870,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1163",
+  "month": "2026-10",
+  "city": "上海",
+  "amount": 790,
+  "status": "paid"
+ },
+ {
+  "id": "B1164",
+  "month": "2026-10",
+  "city": "上海",
+  "amount": 180,
+  "status": "paid"
+ },
+ {
+  "id": "B1165",
+  "month": "2026-10",
+  "city": "杭州",
+  "amount": 100,
+  "status": "paid"
+ },
+ {
+  "id": "B1166",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 450,
+  "status": "paid"
+ },
+ {
+  "id": "B1167",
+  "month": "2026-10",
+  "city": "杭州",
+  "amount": 280,
+  "status": "paid"
+ },
+ {
+  "id": "B1168",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 860,
+  "status": "paid"
+ },
+ {
+  "id": "B1169",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 750,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1170",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 580,
+  "status": "paid"
+ },
+ {
+  "id": "B1171",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 190,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1172",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 680,
+  "status": "paid"
+ },
+ {
+  "id": "B1173",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 370,
+  "status": "paid"
+ },
+ {
+  "id": "B1174",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 790,
+  "status": "paid"
+ },
+ {
+  "id": "B1175",
+  "month": "2026-10",
+  "city": "杭州",
+  "amount": 310,
+  "status": "paid"
+ },
+ {
+  "id": "B1176",
+  "month": "2026-10",
+  "city": "上海",
+  "amount": 830,
+  "status": "paid"
+ },
+ {
+  "id": "B1177",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 190,
+  "status": "paid"
+ },
+ {
+  "id": "B1178",
+  "month": "2026-10",
+  "city": "杭州",
+  "amount": 650,
+  "status": "paid"
+ },
+ {
+  "id": "B1179",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 640,
+  "status": "paid"
+ },
+ {
+  "id": "B1180",
+  "month": "2026-10",
+  "city": "杭州",
+  "amount": 420,
+  "status": "paid"
+ },
+ {
+  "id": "B1181",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 490,
+  "status": "paid"
+ },
+ {
+  "id": "B1182",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 820,
+  "status": "paid"
+ },
+ {
+  "id": "B1183",
+  "month": "2026-10",
+  "city": "杭州",
+  "amount": 610,
+  "status": "paid"
+ },
+ {
+  "id": "B1184",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 360,
+  "status": "paid"
+ },
+ {
+  "id": "B1185",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 150,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1186",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 370,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1187",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 410,
+  "status": "paid"
+ },
+ {
+  "id": "B1188",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 620,
+  "status": "paid"
+ },
+ {
+  "id": "B1189",
+  "month": "2026-10",
+  "city": "杭州",
+  "amount": 490,
+  "status": "paid"
+ },
+ {
+  "id": "B1190",
+  "month": "2026-10",
+  "city": "杭州",
+  "amount": 170,
+  "status": "paid"
+ },
+ {
+  "id": "B1191",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 440,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1192",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 260,
+  "status": "paid"
+ },
+ {
+  "id": "B1193",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 840,
+  "status": "paid"
+ },
+ {
+  "id": "B1194",
+  "month": "2026-10",
+  "city": "上海",
+  "amount": 550,
+  "status": "paid"
+ },
+ {
+  "id": "B1195",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 220,
+  "status": "paid"
+ },
+ {
+  "id": "B1196",
+  "month": "2026-10",
+  "city": "上海",
+  "amount": 530,
+  "status": "paid"
+ },
+ {
+  "id": "B1197",
+  "month": "2026-10",
+  "city": "北京",
+  "amount": 430,
+  "status": "paid"
+ },
+ {
+  "id": "B1198",
+  "month": "2026-10",
+  "city": "上海",
+  "amount": 480,
+  "status": "paid"
+ },
+ {
+  "id": "B1199",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 260,
+  "status": "paid"
+ },
+ {
+  "id": "B1200",
+  "month": "2026-10",
+  "city": "成都",
+  "amount": 890,
+  "status": "paid"
+ },
+ {
+  "id": "B1201",
+  "month": "2026-11",
+  "city": "杭州",
+  "amount": 600,
+  "status": "paid"
+ },
+ {
+  "id": "B1202",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 400,
+  "status": "paid"
+ },
+ {
+  "id": "B1203",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 420,
+  "status": "paid"
+ },
+ {
+  "id": "B1204",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 530,
+  "status": "paid"
+ },
+ {
+  "id": "B1205",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 770,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1206",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 810,
+  "status": "paid"
+ },
+ {
+  "id": "B1207",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 270,
+  "status": "paid"
+ },
+ {
+  "id": "B1208",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 590,
+  "status": "paid"
+ },
+ {
+  "id": "B1209",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 490,
+  "status": "paid"
+ },
+ {
+  "id": "B1210",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 100,
+  "status": "paid"
+ },
+ {
+  "id": "B1211",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 680,
+  "status": "paid"
+ },
+ {
+  "id": "B1212",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 370,
+  "status": "paid"
+ },
+ {
+  "id": "B1213",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 860,
+  "status": "paid"
+ },
+ {
+  "id": "B1214",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 540,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1215",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 400,
+  "status": "paid"
+ },
+ {
+  "id": "B1216",
+  "month": "2026-11",
+  "city": "杭州",
+  "amount": 500,
+  "status": "paid"
+ },
+ {
+  "id": "B1217",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 700,
+  "status": "paid"
+ },
+ {
+  "id": "B1218",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 430,
+  "status": "paid"
+ },
+ {
+  "id": "B1219",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 530,
+  "status": "paid"
+ },
+ {
+  "id": "B1220",
+  "month": "2026-11",
+  "city": "杭州",
+  "amount": 590,
+  "status": "paid"
+ },
+ {
+  "id": "B1221",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 450,
+  "status": "paid"
+ },
+ {
+  "id": "B1222",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 680,
+  "status": "paid"
+ },
+ {
+  "id": "B1223",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 780,
+  "status": "paid"
+ },
+ {
+  "id": "B1224",
+  "month": "2026-11",
+  "city": "杭州",
+  "amount": 620,
+  "status": "cancelled"
+ },
+ {
+  "id": "B1225",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 130,
+  "status": "paid"
+ },
+ {
+  "id": "B1226",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 150,
+  "status": "paid"
+ },
+ {
+  "id": "B1227",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 830,
+  "status": "paid"
+ },
+ {
+  "id": "B1228",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 200,
+  "status": "paid"
+ },
+ {
+  "id": "B1229",
+  "month": "2026-11",
+  "city": "北京",
+  "amount": 210,
+  "status": "paid"
+ },
+ {
+  "id": "B1230",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 500,
+  "status": "paid"
+ },
+ {
+  "id": "B1231",
+  "month": "2026-11",
+  "city": "成都",
+  "amount": 200,
+  "status": "paid"
+ },
+ {
+  "id": "B1232",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 370,
+  "status": "paid"
+ },
+ {
+  "id": "B1233",
+  "month": "2026-11",
+  "city": "杭州",
+  "amount": 250,
+  "status": "paid"
+ },
+ {
+  "id": "B1234",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 420,
+  "status": "paid"
+ },
+ {
+  "id": "B1235",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 270,
+  "status": "paid"
+ },
+ {
+  "id": "B1236",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 290,
+  "status": "paid"
+ },
+ {
+  "id": "B1237",
+  "month": "2026-11",
+  "city": "杭州",
+  "amount": 520,
+  "status": "paid"
+ },
+ {
+  "id": "B1238",
+  "month": "2026-11",
+  "city": "杭州",
+  "amount": 160,
+  "status": "paid"
+ },
+ {
+  "id": "B1239",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 820,
+  "status": "paid"
+ },
+ {
+  "id": "B1240",
+  "month": "2026-11",
+  "city": "上海",
+  "amount": 650,
+  "status": "cancelled"
+ }
+]

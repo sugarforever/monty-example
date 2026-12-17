@@ -1,0 +1,6 @@
+[project]
+name = "monty-demo"
+version = "0.1.0"
+description = "《Monty：为什么要给 Agent 做一个 Python 解释器？》配套 demo"
+requires-python = ">=3.11"
+dependencies = ["pydantic-monty==1.7.0"]

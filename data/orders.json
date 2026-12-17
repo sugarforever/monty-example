@@ -1,0 +1,9 @@
+[
+  {"id": "A101", "month": "2026-11", "city": "上海", "amount": 320, "status": "paid", "note": ""},
+  {"id": "A102", "month": "2026-11", "city": "杭州", "amount": 180, "status": "paid", "note": ""},
+  {"id": "A103", "month": "2026-11", "city": "上海", "amount": 450, "status": "cancelled", "note": ""},
+  {"id": "A104", "month": "2026-11", "city": "成都", "amount": 260, "status": "paid", "note": ""},
+  {"id": "A105", "month": "2026-11", "city": "杭州", "amount": 540, "status": "paid", "note": ""},
+  {"id": "A106", "month": "2026-11", "city": "上海", "amount": 320, "status": "paid", "note": "重复扣款"},
+  {"id": "A107", "month": "2026-10", "city": "成都", "amount": 990, "status": "paid", "note": ""}
+]

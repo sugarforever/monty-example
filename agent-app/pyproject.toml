@@ -1,0 +1,9 @@
+[project]
+name = "orders-agent"
+version = "0.1.0"
+description = "用 Pydantic AI 写的订单助手，命令行对话"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic-ai-harness[codemode]>=0.81.0",
+    "pydantic-ai-slim[openai]>=2.81.0",
+]
